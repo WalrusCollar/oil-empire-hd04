@@ -1,4 +1,4 @@
-
+Experience oil empire like never before with top Scripts for oil empire, the #1 Script. Includes invisibility and no cooldown for unbeatable
 
 
 
